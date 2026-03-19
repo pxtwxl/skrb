@@ -1,0 +1,124 @@
+/* ===== Board Settings Panel ===== */
+.board-settings-panel {
+  position: fixed;
+  top: 80px;
+  right: 16px;
+  z-index: 100;
+  width: 260px;
+
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+
+  animation: slideInRight 200ms ease;
+}
+
+.settings-separator {
+  height: 1px;
+  background: var(--border-color);
+  margin: 4px 0;
+}
+
+.export-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.settings-btn {
+  flex: 1;
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.settings-btn:hover {
+  background: var(--bg-secondary);
+  border-color: var(--accent);
+  color: var(--accent);
+  box-shadow: 0 0 12px var(--accent-glow);
+}
+
+.settings-btn:active {
+  transform: scale(0.96);
+}
+
+.settings-btn.danger {
+  border-color: rgba(255, 107, 107, 0.3);
+  color: var(--danger);
+}
+
+.settings-btn.danger:hover {
+  background: rgba(255, 107, 107, 0.1);
+  border-color: var(--danger);
+  box-shadow: 0 0 12px rgba(255, 107, 107, 0.15);
+}
+
+/* ===== Zoom Controls ===== */
+.zoom-controls {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  z-index: 100;
+
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.zoom-btn {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.zoom-btn:hover {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.zoom-btn:active {
+  transform: scale(0.9);
+}
+
+.zoom-btn.zoom-fit {
+  font-size: 18px;
+}
+
+.zoom-level {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  min-width: 42px;
+  text-align: center;
+  user-select: none;
+}

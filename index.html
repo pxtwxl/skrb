@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="A powerful, open-source whiteboard drawing tool for sketching diagrams, wireframes, and illustrations with a hand-drawn feel." />
+  <title>Skrb — Sketch Anything</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/index.css" />
+  <link rel="stylesheet" href="/src/styles/toolbar.css" />
+  <link rel="stylesheet" href="/src/styles/properties.css" />
+  <link rel="stylesheet" href="/src/styles/board-settings.css" />
+</head>
+
+<body>
+  <canvas id="drawing-canvas"></canvas>
+
+  <!-- Toolbar -->
+  <div id="toolbar" class="toolbar"></div>
+
+  <!-- Properties Panel (appears when element selected) -->
+  <div id="properties-panel" class="properties-panel hidden"></div>
+
+  <!-- Board Settings Panel -->
+  <div id="board-settings-panel" class="board-settings-panel hidden"></div>
+
+  <!-- Zoom Controls -->
+  <div id="zoom-controls" class="zoom-controls"></div>
+
+  <!-- Text editing overlay (for inline text editing) -->
+  <textarea id="text-editor" class="text-editor hidden"></textarea>
+
+  <!-- Hidden file input for image import -->
+  <input type="file" id="image-import-input" accept="image/*" class="hidden-input" />
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
